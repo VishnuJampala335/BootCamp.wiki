@@ -1,1 +1,1 @@
-![yes](https://drive.google.com/drive/u/2/my-drive)
+![yes](https://github.com/VishnuJampala335/BootCamp/blob/master/Quiz/Screenshot%202020-09-23%20at%202.32.13%20PM.png)
